@@ -82,7 +82,7 @@ steps:
       ]
 
   - id: upload-axe-results-gcs
-    name: 'gcr.io/cloud-builders/gsutil@sha256:386bf19745cfa9976fc9e7f979857090be9152b30bf3f50527c6ace1de9d2673'
+    name: 'gcr.io/cloud-builders/gsutil@sha256:7430482e2b5f96fae49ffe7b7fc80cc8ecf004e625712cb0f28cfe610975e4dd'
     entrypoint: 'bash'
     args:
       - '-c'
